@@ -1,0 +1,408 @@
+/* Dish Page */
+.dish-page {
+  min-height: 100vh;
+  background: #101314;
+  padding-top: 100px;
+  padding-bottom: 80px;
+}
+
+.dish-page__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+.dish-page__not-found {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.dish-page__not-found-text {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.255;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 30px;
+}
+
+.dish-page__back-link {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.255;
+  color: rgba(255, 255, 255, 0.6);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 40px;
+  transition: color 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.dish-page__back-link:hover {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.dish-page__back-button {
+  font-family: "Mulish", sans-serif;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 1.255;
+  color: rgba(255, 255, 255, 0.8);
+  background: #a9824e;
+  border: none;
+  border-radius: 20px;
+  padding: 16px 40px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.dish-page__back-button:hover {
+  background: #8a6c45;
+}
+
+/* Main Dish Section */
+.dish-page__main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 100px;
+  background: rgba(30, 32, 34, 0.5);
+  border-radius: 16px;
+  padding: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.dish-page__image-wrapper {
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: rgba(30, 32, 34, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.dish-page__heart-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.dish-page__heart-button:hover {
+  background: rgba(0, 0, 0, 0.7);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: scale(1.1);
+}
+
+.dish-page__heart-button--active {
+  color: #ff6b6b;
+  border-color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.2);
+}
+
+.dish-page__heart-button--active:hover {
+  background: rgba(255, 107, 107, 0.3);
+}
+
+.dish-page__image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.dish-page__content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.dish-page__title {
+  font-family: "Italiana", serif;
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0;
+}
+
+.dish-page__meta {
+  display: flex;
+  gap: 24px;
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.255;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.dish-page__weight,
+.dish-page__category {
+  margin: 0;
+}
+
+.dish-page__price {
+  font-family: "Mulish", sans-serif;
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 1.255;
+  color: #a9824e;
+  margin: 0;
+}
+
+.dish-page__description {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+.dish-page__favorite-button {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.255;
+  color: rgba(255, 255, 255, 0.8);
+  background: rgba(169, 130, 78, 0.2);
+  border: 1px solid rgba(169, 130, 78, 0.5);
+  border-radius: 20px;
+  padding: 12px 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: fit-content;
+}
+
+.dish-page__favorite-button:hover {
+  background: rgba(169, 130, 78, 0.3);
+  border-color: rgba(169, 130, 78, 0.7);
+}
+
+.dish-page__favorite-button--active {
+  background: #a9824e;
+  border-color: #a9824e;
+}
+
+.dish-page__favorite-button--active:hover {
+  background: #8a6c45;
+  border-color: #8a6c45;
+}
+
+.dish-page__ingredients {
+  margin-top: 8px;
+}
+
+.dish-page__ingredients-title {
+  font-family: "Mulish", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.255;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 0 16px 0;
+}
+
+.dish-page__ingredients-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dish-page__ingredient {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.255;
+  color: rgba(255, 255, 255, 0.7);
+  background: rgba(30, 32, 34, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 8px 16px;
+}
+
+.dish-page__order-button {
+  font-family: "Mulish", sans-serif;
+  font-weight: 300;
+  font-size: 24px;
+  line-height: 1.255;
+  color: rgba(255, 255, 255, 0.8);
+  background: #a9824e;
+  border: none;
+  border-radius: 20px;
+  padding: 20px 40px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 8px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.dish-page__order-button:hover {
+  background: #8a6c45;
+}
+
+/* Related Dishes Section */
+.dish-page__related {
+  margin-top: 80px;
+}
+
+.dish-page__related-title {
+  font-family: "Italiana", serif;
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0 0 40px 0;
+  text-align: center;
+}
+
+.dish-page__related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.dish-page__related-item {
+  background: rgba(30, 32, 34, 0.5);
+  border-radius: 16px;
+  padding: 24px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dish-page__related-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  border-color: rgba(169, 130, 78, 0.2);
+  background: rgba(35, 37, 39, 0.7);
+}
+
+.dish-page__related-image-wrapper {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: rgba(30, 32, 34, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dish-page__related-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.dish-page__related-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dish-page__related-name {
+  font-family: "Mulish", sans-serif;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.255;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+}
+
+.dish-page__related-description {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.dish-page__related-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.dish-page__related-weight {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.255;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.dish-page__related-price {
+  font-family: "Mulish", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.255;
+  color: #a9824e;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .dish-page__main {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .dish-page__image-wrapper {
+    height: 400px;
+  }
+
+  .dish-page__title {
+    font-size: 48px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dish-page__container {
+    padding: 20px;
+  }
+
+  .dish-page__main {
+    padding: 24px;
+  }
+
+  .dish-page__title {
+    font-size: 36px;
+  }
+
+  .dish-page__related-title {
+    font-size: 36px;
+  }
+
+  .dish-page__related-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

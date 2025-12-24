@@ -1,0 +1,684 @@
+/* Booking Page */
+.booking-page {
+  min-height: 100vh;
+  background: #101314;
+  padding-top: 100px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-page__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  width: 100%;
+}
+
+.booking-page__title {
+  font-family: "Italiana", serif;
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0 0 16px 0;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+.booking-page__subtitle {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0 0 40px 0;
+  text-align: center;
+}
+
+.booking-page__plan-wrapper {
+  margin-bottom: 60px;
+}
+
+.booking-page__form-wrapper {
+  background: rgba(30, 32, 34, 0.6);
+  border-radius: 20px;
+  padding: 48px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.booking-page__form-title {
+  font-family: "Italiana", serif;
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0 0 32px 0;
+  text-align: center;
+}
+
+.booking-page__form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.booking-page__form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.booking-page__field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.booking-page__label {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.booking-page__input {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.9);
+  background: rgba(16, 19, 20, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 16px 20px;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.booking-page__input:focus {
+  border-color: #a9824e;
+  background: rgba(16, 19, 20, 0.95);
+  box-shadow: 0 0 0 3px rgba(169, 130, 78, 0.1);
+}
+
+.booking-page__input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.booking-page__input--textarea {
+  resize: vertical;
+  min-height: 100px;
+  font-family: inherit;
+}
+
+.booking-page__button {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.9);
+  background: #a9824e;
+  border: none;
+  border-radius: 12px;
+  padding: 18px 32px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 8px;
+}
+
+.booking-page__button:hover:not(:disabled) {
+  background: #8a6c45;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(169, 130, 78, 0.3);
+}
+
+.booking-page__button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.booking-page__button--cancel {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 0;
+}
+
+.booking-page__button--cancel:hover {
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.booking-page__error {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.1);
+  border: 1px solid rgba(255, 107, 107, 0.3);
+  border-radius: 8px;
+  padding: 12px 16px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.booking-page__success {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #51cf66;
+  background: rgba(81, 207, 102, 0.1);
+  border: 1px solid rgba(81, 207, 102, 0.3);
+  border-radius: 8px;
+  padding: 12px 16px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* Сводка заказов гостей */
+.booking-page__orders-summary {
+  background: rgba(169, 130, 78, 0.05);
+  border: 2px solid rgba(169, 130, 78, 0.2);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.booking-page__orders-title {
+  font-family: "Mulish", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 0 16px 0;
+}
+
+.booking-page__order-item {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.booking-page__order-item:last-child {
+  margin-bottom: 0;
+}
+
+.booking-page__order-header {
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.booking-page__order-guest {
+  font-family: "Mulish", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.booking-page__order-dishes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.booking-page__order-dish {
+  font-family: "Mulish", sans-serif;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.booking-page__order-dish-name {
+  font-weight: 500;
+}
+
+.booking-page__order-dish-excluded {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .booking-page {
+    padding-top: 80px;
+  }
+
+  .booking-page__container {
+    padding: 40px 20px;
+  }
+
+  .booking-page__title {
+    font-size: 42px;
+  }
+
+  .booking-page__subtitle {
+    font-size: 18px;
+  }
+
+  .booking-page__form-wrapper {
+    padding: 32px 24px;
+  }
+
+  .booking-page__form-title {
+    font-size: 28px;
+  }
+
+  .booking-page__form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Booking Plan - 2D планировка ресторана */
+.booking-plan {
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.booking-plan__container {
+  position: relative;
+  width: 1840px;
+  max-width: 100%;
+  height: 816px;
+  background: #bbbbbb;
+  border-radius: 20px;
+  overflow: visible;
+  box-shadow:
+    0px 8px 10px -6px rgba(0, 0, 0, 0.1),
+    0px 20px 25px -5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 24px;
+  margin: 0 auto 24px;
+}
+
+.booking-plan__background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #bbbbbb 0%, #a0a0a0 100%);
+  z-index: 1;
+}
+
+/* Разделительные линии */
+.booking-plan__divider {
+  position: absolute;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.booking-plan__divider--dotted {
+  border-style: solid;
+  border-color: #a9824e;
+  border-width: 2px 0 0 0;
+  width: 24px;
+  height: 0px;
+  transform: rotate(90deg);
+  transform-origin: 0 0;
+}
+
+.booking-plan__divider--solid {
+  border-style: solid;
+  border-color: #a9824e;
+  border-width: 2px 0 0 0;
+  width: 24px;
+  height: 0px;
+  transform: rotate(90deg);
+  transform-origin: 0 0;
+}
+
+.booking-plan__divider--red {
+  border-style: dashed;
+  border-color: #8a6c45;
+  border-width: 2px 0 0 0;
+  height: 0px;
+  transform: rotate(90deg);
+  transform-origin: 0 0;
+}
+
+/* Вход */
+.booking-plan__entrance {
+  position: absolute;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.booking-plan__entrance-text {
+  font-family: "Mulish", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #101314;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 4px 12px;
+  border-radius: 4px;
+}
+
+/* Лестница */
+.booking-plan__stairs {
+  position: absolute;
+  width: 120px;
+  height: 180px;
+  z-index: 5;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  background: rgba(139, 108, 69, 0.9);
+  box-shadow:
+    0px 8px 10px -6px rgba(0, 0, 0, 0.1),
+    0px 20px 25px -5px rgba(0, 0, 0, 0.1);
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 10px;
+  border-bottom-left-radius: 20px;
+  transform: rotate(-90deg);
+  transform-origin: 0 0;
+}
+
+.booking-plan__stairs-icon {
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+}
+
+.booking-plan__stairs-step {
+  background: rgba(217, 217, 217, 0.6);
+  border-radius: 2px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.booking-plan__stairs-text {
+  font-family: "Mulish", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #ffffff;
+  line-height: 24px;
+  position: relative;
+  width: 68.82px;
+  height: 24px;
+}
+
+/* Барная стойка (полукруг) - слева */
+.booking-plan__bar {
+  position: absolute;
+  z-index: 3;
+  pointer-events: none;
+  transform: rotate(90deg);
+  transform-origin: 0 0;
+}
+
+.booking-plan__bar-base {
+  position: absolute;
+  left: 20px;
+  top: -10px;
+  width: 380px;
+  height: 190px;
+  padding-bottom: 16px;
+  background: rgba(217, 217, 217, 0.95);
+  box-shadow:
+    0px 8px 10px -6px rgba(0, 0, 0, 0.1),
+    0px 20px 25px -5px rgba(0, 0, 0, 0.1);
+  border-top-left-radius: 16777200px;
+  border-top-right-radius: 16777200px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.booking-plan__bar-text {
+  font-family: "Mulish", sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  color: rgba(16, 19, 20, 0.4);
+  line-height: 36px;
+  position: relative;
+}
+
+/* Барные стулья (визуальные) */
+.booking-plan__bar-chair-visual {
+  position: absolute;
+  border-radius: 50%;
+  background-color: #a9824e;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  z-index: 4;
+  pointer-events: none;
+}
+
+/* Фонтан */
+.booking-plan__fountain {
+  position: absolute;
+  border-radius: 50%;
+  background: #d9d9d9;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+}
+
+.booking-plan__fountain-text {
+  font-family: "Mulish", sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  color: rgba(16, 19, 20, 0.4);
+  line-height: 36px;
+  text-align: center;
+}
+
+/* Сцена - справа */
+.booking-plan__stage {
+  position: absolute;
+  background: #d9d9d9;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+}
+
+.booking-plan__stage-content {
+  font-family: "Mulish", sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  color: rgba(16, 19, 20, 0.4);
+  line-height: 36px;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(90deg);
+  transform-origin: center;
+}
+
+.booking-plan__bar-svg {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+/* Группа стола со стульями */
+.booking-plan__table-group {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  width: 0;
+  height: 0;
+}
+
+.booking-plan__table {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  opacity: 0.9;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  padding: 0;
+  font-family: "Mulish", sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  color: rgba(16, 19, 20, 0.4);
+  line-height: 36px;
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+  background-color: #d9d9d9 !important;
+  margin: 0;
+  min-width: 0;
+  min-height: 0;
+}
+
+.booking-plan__table--rect {
+  border-radius: 10px;
+}
+
+/* Стулья вокруг стола */
+.booking-plan__chair {
+  position: absolute;
+  width: 33px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #a9824e;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* Барный стул */
+.booking-plan__bar-chair {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  min-height: 40px;
+  border-radius: 50%;
+  border: 3px solid rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  opacity: 0.9;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+  padding: 0;
+  font-family: "Mulish", sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+  background-color: #ff8c42 !important;
+}
+
+.booking-plan__table:hover:not(:disabled) {
+  transform: scale(1.15);
+  opacity: 1;
+  box-shadow: 0 0 20px rgba(255, 140, 66, 0.8);
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
+.booking-plan__table--selected {
+  opacity: 1;
+  border-color: #ffffff;
+  border-width: 3px;
+  box-shadow: 0 0 25px rgba(169, 130, 78, 0.9);
+  transform: scale(1.1);
+}
+
+.booking-plan__bar-chair:hover:not(:disabled) {
+  transform: scale(1.15);
+  opacity: 1;
+  box-shadow: 0 0 20px rgba(255, 140, 66, 0.8);
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
+.booking-plan__bar-chair--selected {
+  opacity: 1;
+  border-color: #ffffff;
+  border-width: 3px;
+  box-shadow: 0 0 25px rgba(169, 130, 78, 0.9);
+  transform: scale(1.1);
+}
+
+.booking-plan__table--booked {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.booking-plan__table--booked:hover,
+.booking-plan__bar-chair--booked:hover {
+  transform: scale(1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.booking-plan__table-seats {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  user-select: none;
+  pointer-events: none;
+}
+
+.booking-plan__legend {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.booking-plan__legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.booking-plan__legend-color {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.booking-plan__legend-color--free {
+  background-color: #ff8c42;
+}
+
+.booking-plan__legend-color--selected {
+  background-color: #a9824e;
+  box-shadow: 0 0 10px rgba(169, 130, 78, 0.6);
+}
+
+.booking-plan__legend-color--booked {
+  background-color: #666666;
+  opacity: 0.5;
+}
+

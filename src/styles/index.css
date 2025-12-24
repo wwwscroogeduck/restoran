@@ -1,0 +1,4 @@
+/* Main styles index - imports all modules */
+@import './common/variables.css';
+@import './common/app.css';
+

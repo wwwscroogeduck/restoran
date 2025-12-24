@@ -1,0 +1,324 @@
+/* 
+ * CSS Module для компонента Group_2 (План ресторана)
+ * Все классы имеют локальную область видимости благодаря CSS Modules
+ * Использование CSS Modules устраняет необходимость в префиксах типа БЭМ
+ */
+
+/* ===== Основной контейнер ===== */
+.Group_2_68_479 {
+  width: min(1840px, 95.83vw);
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1840 / 816.001;
+  position: relative;
+  margin: 0 auto;
+}
+
+/* ===== Фоновое изображение ===== */
+.Group_1_53_4 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  object-fit: cover;
+}
+
+/* ===== Бар секция ===== */
+.N_68_324 {
+  width: 420px;
+  height: 180px;
+  position: absolute;
+  left: 180px;
+  top: 142px;
+  transform: rotate(90deg);
+  transform-origin: 0 0;
+}
+
+.Container_68_325 {
+  background: #d9d9d9f2;
+  border-radius: 16777200px 16777200px 0 0;
+  justify-content: center;
+  align-items: flex-end;
+  width: 380px;
+  height: 190px;
+  padding-bottom: 16px;
+  display: flex;
+  box-shadow:
+    0 20px 25px -5px #0000001a,
+    0 8px 10px -6px #0000001a;
+  position: absolute;
+  left: 20px;
+  top: -10px;
+}
+
+.generated_Бар_68_327 {
+  color: #10131466;
+  font-family: Mulish;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 36px;
+  display: inline-block;
+}
+
+/* Декоративные элементы бара */
+.Container_68_330 {
+  background: #a9824e;
+  border-radius: 16777200px;
+  width: 33px;
+  height: 32px;
+  position: absolute;
+  left: 33px;
+  top: 45px;
+}
+
+.Container_68_331 {
+  background: #a9824e;
+  border-radius: 16777200px;
+  width: 32px;
+  height: 32px;
+  position: absolute;
+  left: 69px;
+  top: 4px;
+}
+
+.Container_68_332 {
+  background: #a9824e;
+  border-radius: 16777200px;
+  width: 33px;
+  height: 33px;
+  position: absolute;
+  left: 114px;
+  top: -26px;
+}
+
+.Container_68_333 {
+  background: #a9824e;
+  border-radius: 16777200px;
+  width: 32px;
+  height: 33px;
+  position: absolute;
+  left: 167px;
+  top: -41px;
+}
+
+.Container_68_334 {
+  background: #a9824e;
+  border-radius: 16777200px;
+  width: 32px;
+  height: 33px;
+  position: absolute;
+  left: 221px;
+  top: -41px;
+}
+
+.Container_68_335 {
+  background: #a9824e;
+  border-radius: 16777200px;
+  width: 33px;
+  height: 33px;
+  position: absolute;
+  left: 273px;
+  top: -26px;
+}
+
+.Container_68_336 {
+  background: #a9824e;
+  border-radius: 16777200px;
+  width: 32px;
+  height: 32px;
+  position: absolute;
+  left: 319px;
+  top: 4px;
+}
+
+.Container_68_337 {
+  background: #a9824e;
+  border-radius: 16777200px;
+  width: 33px;
+  height: 32px;
+  position: absolute;
+  left: 354px;
+  top: 45px;
+}
+
+/* ===== Линии и разделители ===== */
+.generated_Вход_68_343 {
+  color: #4c4e4f;
+  font-family: Mulish;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  display: inline-block;
+  position: absolute;
+  left: 74px;
+  top: 0px;
+}
+
+/* Пунктирная линия, отделяющая бар от основной части */
+.Bar_Divider_Line {
+  position: absolute;
+  left: 400px;
+  top: 0;
+  width: 2px;
+  height: 900px;
+  border-left: 3px dashed #a9824e;
+  z-index: 10;
+  pointer-events: none;
+}
+
+/* ===== Специальные элементы (туалеты, колонна) ===== */
+.Group_26_153_53 {
+  width: 221px;
+  height: 558px;
+  position: absolute;
+  left: 1619px;
+  top: 131px;
+}
+
+.Group_25_153_52 {
+  width: 304px;
+  height: 304px;
+  position: absolute;
+  left: 985px;
+  top: 258px;
+}
+
+/* ===== Стили столов ===== */
+/* Базовые стили применяются ко всем столам */
+.Group_14_153_41,
+.Group_17_153_44,
+.Group_16_153_43,
+.Group_15_153_42,
+.Group_24_153_51,
+.Group_18_153_45,
+.Group_19_153_46,
+.Group_23_153_50,
+.Group_22_153_49,
+.Group_21_153_48,
+.Group_20_153_47 {
+  position: absolute;
+  cursor: pointer;
+  transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+/* Позиционирование стола 1 */
+.Group_14_153_41 {
+  width: 199px;
+  height: 235px;
+  left: 459px;
+  top: 58px;
+}
+
+/* Позиционирование стола 2 */
+.Group_17_153_44 {
+  width: 199px;
+  height: 235px;
+  left: 459px;
+  top: 609px;
+}
+
+/* Позиционирование стола 3 */
+.Group_16_153_43 {
+  width: 163px;
+  height: 163px;
+  left: 735px;
+  top: 454px;
+}
+
+/* Позиционирование стола 4 */
+.Group_15_153_42 {
+  width: 163px;
+  height: 163px;
+  left: 735px;
+  top: 235px;
+}
+
+/* Позиционирование стола 5 */
+.Group_24_153_51 {
+  width: 88px;
+  height: 225px;
+  left: 964px;
+  top: 40px;
+}
+
+/* Позиционирование стола 6 */
+.Group_18_153_45 {
+  width: 88px;
+  height: 225px;
+  left: 964px;
+  top: 619px;
+}
+
+/* Позиционирование стола 7 */
+.Group_19_153_46 {
+  width: 88px;
+  height: 225px;
+  left: 1176px;
+  top: 619px;
+}
+
+/* Позиционирование стола 8 */
+.Group_23_153_50 {
+  width: 88px;
+  height: 225px;
+  left: 1176px;
+  top: 40px;
+}
+
+/* Позиционирование стола 10 */
+.Group_22_153_49 {
+  width: 163px;
+  height: 163px;
+  left: 1329px;
+  top: 169px;
+}
+
+/* Позиционирование стола 11 */
+.Group_21_153_48 {
+  width: 163px;
+  height: 163px;
+  left: 1408px;
+  top: 354px;
+}
+
+/* Позиционирование стола 12 */
+.Group_20_153_47 {
+  width: 163px;
+  height: 163px;
+  left: 1329px;
+  top: 531px;
+}
+
+/* ===== Состояния столов ===== */
+/* camelCase версии (рекомендуется для CSS Modules) */
+.tableBooked {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.tableSelected {
+  opacity: 1;
+  filter: brightness(1.2);
+}
+
+.tableFree {
+  opacity: 0.9;
+}
+
+/* Версии с дефисами для обратной совместимости с компонентом */
+.table-booked {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.table-selected {
+  opacity: 1;
+  filter: brightness(1.2);
+}
+
+.table-free {
+  opacity: 0.9;
+}

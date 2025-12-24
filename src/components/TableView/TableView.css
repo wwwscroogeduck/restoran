@@ -1,0 +1,90 @@
+/* Table View */
+.table-view {
+  width: 100%;
+}
+
+.table-view__container {
+  position: relative;
+  width: 100%;
+  background: rgba(30, 32, 34, 0.6);
+  border-radius: 16px;
+  padding: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.table-view__svg-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 437px;
+  height: auto;
+  aspect-ratio: 437 / 1016;
+}
+
+.table-view__svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  background: transparent;
+}
+
+.table-view__table-shape {
+  pointer-events: none;
+}
+
+.table-view__seats-label {
+  pointer-events: none;
+  user-select: none;
+}
+
+.table-view__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.table-view__plate {
+  pointer-events: all;
+  transition: none; /* Статичные сиденья без анимаций */
+}
+
+/* Убираем hover эффекты для статичных сидений */
+.table-view__plate:hover {
+  transform: none;
+  filter: none;
+}
+
+.table-view__plate-number,
+.table-view__plate-name {
+  pointer-events: none;
+  user-select: none;
+}
+
+.table-view__info {
+  text-align: center;
+}
+
+.table-view__title {
+  font-family: "Italiana", serif;
+  font-weight: 400;
+  font-size: 32px;
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0 0 8px 0;
+}
+
+.table-view__seats,
+.table-view__guests-count {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 4px 0;
+}
+

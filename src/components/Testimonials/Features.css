@@ -1,0 +1,73 @@
+/* Features Section */
+.features {
+  padding: 40px;
+  background: #101314;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+.features__container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: min(1840px, 95.83vw);
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.features__title {
+  font-family: "Mulish", sans-serif;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 1.255;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0;
+}
+
+.features__description {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.255;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+  max-width: 551px;
+}
+
+.features__plan {
+  width: 100%;
+  height: 816px;
+  background: #bbbbbb;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.restaurant-plan {
+  width: 100%;
+  height: 100%;
+}
+
+.restaurant-plan__image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .features {
+    padding: 20px;
+  }
+
+  .features__title {
+    font-size: 32px;
+  }
+
+  .features__plan {
+    height: auto;
+    min-height: 400px;
+    aspect-ratio: 1840 / 816;
+  }
+}
+
